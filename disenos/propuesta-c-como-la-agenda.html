@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <title>Propuesta C · Misma identidad que la agenda</title>
+  <link rel="stylesheet" href="propuesta-c.css">
+</head>
+<body>
+  <header class="barra">
+    <a href="#inicio" class="marca">DeMaria Consultorios</a>
+    <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu">Menú</button>
+    <nav id="menu" class="menu">
+      <a href="#consultorios">Consultorios</a>
+      <a href="#precios">Precios</a>
+      <a href="#ubicacion">Ubicación</a>
+      <a href="#" class="boton boton--pino js-agenda">Ingresar a la agenda</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="inicio" class="portada">
+      <div>
+        <h1>Tu consultorio, a tu hora.</h1>
+        <p>Cuatro consultorios en Cordón Sur, Montevideo, por <span data-config="precioHora">$280</span> la hora.</p>
+        <div class="acciones">
+          <a href="#" class="boton boton--pino js-whatsapp">Consultar por WhatsApp</a>
+          <a href="#" class="boton boton--borde js-agenda">Ya tengo usuario</a>
+        </div>
+      </div>
+      <img src="../imagenes/consultorio-4.webp" alt="Consultorio con sillones y ventanas de vidrio">
+    </section>
+
+    <section id="consultorios" class="seccion">
+      <h2>Elegí tu consultorio</h2>
+      <div class="salas">
+        <article class="sala sala--2">
+          <img src="../imagenes/consultorio-2-escritorio.webp" alt="Consultorio 2 con escritorio y camilla">
+          <h3>Consultorio 2</h3>
+          <p>Escritorio y camilla. Atención médica, odontología, fisioterapia.</p>
+        </article>
+        <article class="sala sala--3">
+          <img src="../imagenes/consultorio-3.webp" alt="Consultorio 3 con sillones y escritorio">
+          <h3>Consultorio 3</h3>
+          <p>Escritorio y sillones. Abogados, escribanos, psicólogos.</p>
+        </article>
+        <article class="sala sala--4">
+          <img src="../imagenes/consultorio-4.webp" alt="Consultorio 4 con sillones">
+          <h3>Consultorio 4</h3>
+          <p>Sillones. Psicología, coaching, sesiones individuales.</p>
+        </article>
+        <article class="sala sala--5">
+          <img src="../imagenes/consultorio-5-camilla.webp" alt="Consultorio 5 con camilla">
+          <h3>Consultorio 5</h3>
+          <p>Camilla. Masajes, fisioterapia, reiki.</p>
+        </article>
+      </div>
+      <p class="incluye">Todos con aire acondicionado, WiFi, sala de espera, recepción y cobertura SUAT.</p>
+    </section>
+
+    <section id="precios" class="seccion columnas">
+      <div class="caja">
+        <h2>Tarifas</h2>
+        <p class="monto"><span data-config="precioHora">$280</span> <small>por hora</small></p>
+        <p>Cuponeras y paquetes a consultar. Talleres y reuniones para hasta <span data-config="tallerMaximo">10</span> personas.</p>
+        <p>Cancelar o cambiar el horario no tiene costo si avisás con <span data-config="cancelacionHoras">24</span> hs de anticipación.</p>
+      </div>
+      <div class="caja">
+        <h2>Horarios</h2>
+        <table><tbody id="horarios-tbody"></tbody></table>
+      </div>
+    </section>
+
+    <section id="ubicacion" class="seccion columnas">
+      <div class="caja">
+        <h2>Cordón Sur</h2>
+        <p data-config="direccion"></p>
+        <p>A una cuadra de Av. Rivera y tres de 18 de Julio.</p>
+        <p><strong>WhatsApp:</strong> <span data-config="whatsappVisible"></span></p>
+        <a href="#" class="boton boton--pino js-whatsapp">Escribir por WhatsApp</a>
+      </div>
+      <div class="mapa" aria-label="Mapa de ubicación"></div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <span>&copy; <span id="anio"></span> DeMaria Consultorios</span>
+    <a href="#" class="js-agenda">Ingresar a la agenda</a>
+    <span>by TechFaro · <a href="mailto:techfaro.code@gmail.com">techfaro.code@gmail.com</a></span>
+  </footer>
+
+  <script src="../js/config.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>

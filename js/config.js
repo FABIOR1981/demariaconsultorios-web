@@ -17,6 +17,10 @@ const CONFIG = {
   // Mensaje que se precarga cuando alguien toca un botón de reserva.
   mensajeWhatsapp: "Hola, quisiera consultar disponibilidad para reservar un consultorio en DeMaria Consultorios.",
 
+  // ----- Agenda -----
+  // Al pasar a un dominio propio, cambiar solo esta línea.
+  agendaUrl: "https://espaciav2-base.pages.dev/",
+
   // ----- Ubicación -----
   direccion: "Dr. Pablo de María 1334, Cordón, Montevideo",
   // Link de inserción de Google Maps (el valor de src del iframe).

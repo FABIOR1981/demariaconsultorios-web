@@ -1,0 +1,72 @@
+/* Colores y tipografía tomados de la agenda para que web y aplicación se vean como un solo producto */
+@font-face {
+  font-family: "Schibsted Grotesk";
+  font-weight: 400 900;
+  font-display: swap;
+  src: url("fuentes/schibsted-grotesk.woff2") format("woff2");
+}
+
+:root { --tinta: #17303b; --suave: #4a606b; --bruma: #edf1f0; --linea: #d3dcdb; --pino: #0f7b6c; --lado: max(20px, calc((100% - 1120px) / 2)); }
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; font: 400 1rem/1.55 "Schibsted Grotesk", system-ui, sans-serif; color: var(--tinta); background: var(--bruma); }
+img { display: block; max-width: 100%; }
+a { color: inherit; }
+h1, h2, h3 { line-height: 1.1; margin: 0 0 0.5em; }
+h1 { font-size: clamp(2.4rem, 6vw, 4.2rem); max-width: 11ch; }
+h2 { font-size: 1.7rem; }
+
+.barra { position: sticky; top: 0; z-index: 10; display: flex; align-items: center; justify-content: space-between; padding: 12px var(--lado); background: var(--tinta); color: #cfe0e0; }
+.marca { font-weight: 700; font-size: 1.15rem; color: #fff; text-decoration: none; }
+.menu { display: flex; align-items: center; gap: 24px; }
+.menu a { text-decoration: none; }
+.menu-toggle { display: none; background: none; border: 1px solid #4a606b; border-radius: 10px; color: #fff; font: inherit; padding: 6px 12px; }
+
+.boton { display: inline-block; padding: 11px 18px; border: 1px solid transparent; border-radius: 10px; font-weight: 600; text-decoration: none; }
+.boton--pino, .menu .boton--pino { background: var(--pino); color: #fff; }
+.boton--borde { border-color: currentColor; }
+.acciones { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
+
+.portada { display: grid; grid-template-columns: 1.1fr 1fr; align-items: center; gap: 40px; padding: 56px var(--lado); background: var(--tinta); color: #fff; }
+.portada img { width: 100%; height: 440px; object-fit: cover; border-radius: 14px; }
+
+.seccion { padding: 48px var(--lado) 0; }
+.salas { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+.sala { background: #fff; border: 1px solid var(--linea); border-top: 6px solid; border-radius: 14px; overflow: hidden; }
+.sala img { width: 100%; height: 190px; object-fit: cover; }
+.sala h3, .sala p { margin: 14px 16px; }
+.sala p { color: var(--suave); }
+/* Mismos colores que cada consultorio tiene en la agenda */
+.sala--2 { border-top-color: #fbd75b; }
+.sala--3 { border-top-color: #dbadff; }
+.sala--4 { border-top-color: #46d6db; }
+.sala--5 { border-top-color: #51b749; }
+.incluye { color: var(--suave); }
+
+.columnas { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.caja { background: #fff; border: 1px solid var(--linea); border-radius: 14px; padding: 24px; }
+.monto { font-size: 2.6rem; font-weight: 800; margin: 0; }
+.monto small { font-size: 1rem; font-weight: 400; color: var(--suave); }
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: 12px 0; text-align: left; border-bottom: 1px solid var(--linea); }
+td { text-align: right; }
+.mapa { min-height: 300px; border-radius: 14px; overflow: hidden; }
+
+.pie { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; margin-top: 48px; padding: 24px var(--lado); font-size: 0.9rem; color: var(--suave); }
+
+@media (max-width: 900px) {
+  .salas { grid-template-columns: 1fr 1fr; }
+  .portada, .columnas { grid-template-columns: 1fr; }
+  .portada img { height: 280px; }
+}
+
+@media (max-width: 720px) {
+  .menu-toggle { display: block; }
+  .menu { display: none; position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; align-items: stretch; gap: 14px; padding: 16px 20px; background: var(--tinta); }
+  .menu.abierto { display: flex; }
+}
+
+@media (max-width: 520px) {
+  .salas { grid-template-columns: 1fr; }
+}

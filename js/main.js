@@ -26,6 +26,10 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
+  document.querySelectorAll(".js-agenda").forEach((enlace) => {
+    enlace.href = CONFIG.agendaUrl;
+  });
+
   // Todos los botones de reserva llevan a WhatsApp con el mensaje de config.js
   const mensaje = encodeURIComponent(CONFIG.mensajeWhatsapp);
   document.querySelectorAll(".js-whatsapp").forEach((enlace) => {

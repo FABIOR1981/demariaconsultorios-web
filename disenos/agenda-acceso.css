@@ -1,0 +1,43 @@
+.pie__agenda a { font-weight: 600; }
+
+@media (min-width: 721px) and (max-width: 960px) {
+  .menu { gap: 0.8rem; }
+  .menu a:not(.boton) { display: none; }
+}
+
+.puertas { padding: 3rem 0 2rem; }
+.puertas h1 { text-align: center; margin-bottom: 1.8rem; }
+.puertas__grilla { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+.puerta { display: flex; flex-direction: column; overflow: hidden; border-radius: var(--radio); }
+.puerta img { width: 100%; height: 260px; object-fit: cover; }
+.puerta__cuerpo { display: flex; flex: 1; flex-direction: column; align-items: flex-start; gap: 0.4rem; padding: 1.6rem; }
+.puerta__cuerpo .boton { margin-top: auto; }
+.puerta__enlace, .puerta__nota { font-size: 0.9rem; }
+
+.puerta--agenda { background: #17303b; color: #bfd3d3; box-shadow: var(--sombra); }
+.puerta--agenda h2 { color: #fff; }
+.boton--claro { background: #fff; color: #17303b; }
+.puerta__grilla-horarios {
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  grid-template-rows: repeat(4, 1fr);
+  gap: 8px;
+  height: 260px;
+  padding: 1.6rem 1.6rem 0;
+}
+.puerta__grilla-horarios i { border-radius: 8px; background: rgba(255, 255, 255, 0.12); }
+.puerta__grilla-horarios i:nth-child(1) { grid-area: 1 / 1 / 2 / 4; }
+.puerta__grilla-horarios i:nth-child(2) { grid-area: 1 / 5 / 2 / 7; background: #0f7b6c; }
+.puerta__grilla-horarios i:nth-child(3) { grid-area: 2 / 2 / 3 / 5; background: #0f7b6c; }
+.puerta__grilla-horarios i:nth-child(4) { grid-area: 2 / 6 / 3 / 9; }
+.puerta__grilla-horarios i:nth-child(5) { grid-area: 3 / 1 / 4 / 3; }
+.puerta__grilla-horarios i:nth-child(6) { grid-area: 3 / 4 / 4 / 7; }
+.puerta__grilla-horarios i:nth-child(7) { grid-area: 4 / 3 / 5 / 5; background: #0f7b6c; }
+.puerta__grilla-horarios i:nth-child(8) { grid-area: 4 / 6 / 5 / 8; }
+
+@media (max-width: 720px) {
+  .puertas__grilla { grid-template-columns: 1fr; }
+  .puerta--agenda { order: -1; }
+  .puerta img { height: 200px; }
+  .puerta__grilla-horarios { height: 130px; }
+}
