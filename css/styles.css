@@ -738,3 +738,10 @@ h3 { font-size: 1.2rem; }
     scroll-behavior: auto !important;
   }
 }
+
+/* Con el enlace a la agenda, en pantallas medianas el nombre se partía en dos renglones */
+.marca { white-space: nowrap; }
+@media (min-width: 721px) and (max-width: 900px) {
+  .menu { gap: 0.7rem; }
+  .menu a { font-size: 0.85rem; }
+}
