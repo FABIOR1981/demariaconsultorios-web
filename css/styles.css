@@ -745,3 +745,11 @@ h3 { font-size: 1.2rem; }
   .menu { gap: 0.5rem; }
   .menu a { font-size: 0.85rem; }
 }
+
+/* ---------- AUTOAGENDA ---------- */
+.pasos { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.1rem; counter-reset: paso; }
+.pasos li { padding: 1.6rem; counter-increment: paso; }
+.pasos li::before { content: counter(paso); display: block; font-family: var(--fuente); font-size: 2rem; color: var(--petroleo-2); }
+.pasos p { margin: 0; color: var(--texto-suave); }
+.pasos__acciones { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.9rem; margin-top: 2rem; }
+@media (max-width: 720px) { .pasos { grid-template-columns: 1fr; } }
