@@ -790,12 +790,13 @@ h3 { font-size: 1.2rem; }
 /* ---------- GALERÍA ---------- */
 .ver-fotos { margin: 1.5rem 0 0; text-align: center; }
 .corta .tarjeta img { cursor: zoom-in; }
-.fotos { width: 100%; height: 100%; max-width: none; max-height: none; padding: 0; border: 0; background: #0b1c20; color: #fff; overflow: hidden; }
+.fotos { width: 100%; height: 100%; max-width: none; max-height: none; padding: 0; border: 0; background: rgba(11, 28, 32, 0.45); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); color: #fff; overflow: hidden; }
+.fotos::backdrop { background: transparent; }
 body:has(.fotos[open]) { overflow: hidden; }
 .fotos__carril { display: flex; height: 100%; overflow-x: auto; scroll-snap-type: x mandatory; overscroll-behavior: contain; scrollbar-width: none; }
 .fotos figure { flex: 0 0 100%; min-width: 0; margin: 0; padding: 4rem 0 1.5rem; display: flex; flex-direction: column; gap: 0.8rem; scroll-snap-align: center; scroll-snap-stop: always; }
 .fotos img { flex: 1; min-height: 0; width: 100%; object-fit: contain; }
-.fotos figcaption { text-align: center; }
+.fotos figcaption { text-align: center; text-shadow: 0 1px 4px rgba(0, 0, 0, 0.8); }
 .fotos button { position: absolute; width: 44px; height: 44px; border: 0; border-radius: 50%; background: rgba(255, 255, 255, 0.85); color: var(--petroleo); font-size: 1.4rem; line-height: 1; cursor: pointer; }
 .fotos__cerrar { top: 12px; right: 12px; z-index: 1; }
 .fotos__flecha { top: 50%; transform: translateY(-50%); }
