@@ -93,6 +93,7 @@
           </article>
         </div>
 
+        <p class="ver-fotos"><button class="boton boton--secundario" type="button">Ver las 8 fotos</button></p>
       </div>
     </section>
 
@@ -173,6 +174,22 @@
 
   </main>
 
+  <dialog class="fotos" aria-label="Fotos de los consultorios">
+    <button class="fotos__cerrar" type="button" aria-label="Cerrar">✕</button>
+    <div class="fotos__carril">
+      <figure><img src="imagenes/consultorio-2-escritorio.webp" alt="Consultorio 2" loading="lazy"><figcaption>Consultorio 2 · 1 de 8</figcaption></figure>
+      <figure><img src="imagenes/consultorio-2-sillones.webp" alt="Consultorio 2" loading="lazy"><figcaption>Consultorio 2 · 2 de 8</figcaption></figure>
+      <figure><img src="imagenes/consultorio-3.webp" alt="Consultorio 3" loading="lazy"><figcaption>Consultorio 3 · 3 de 8</figcaption></figure>
+      <figure><img src="imagenes/consultorio-4.webp" alt="Consultorio 4" loading="lazy"><figcaption>Consultorio 4 · 4 de 8</figcaption></figure>
+      <figure><img src="imagenes/consultorio-5-camilla.webp" alt="Consultorio 5" loading="lazy"><figcaption>Consultorio 5 · 5 de 8</figcaption></figure>
+      <figure><img src="imagenes/consultorio-5-camilla-2.webp" alt="Consultorio 5" loading="lazy"><figcaption>Consultorio 5 · 6 de 8</figcaption></figure>
+      <figure><img src="imagenes/consultorio-5-sillones.webp" alt="Consultorio 5" loading="lazy"><figcaption>Consultorio 5 · 7 de 8</figcaption></figure>
+      <figure><img src="imagenes/sala-espera.webp" alt="Sala de espera" loading="lazy"><figcaption>Sala de espera · 8 de 8</figcaption></figure>
+    </div>
+    <button class="fotos__flecha fotos__flecha--antes" type="button" aria-label="Foto anterior">‹</button>
+    <button class="fotos__flecha fotos__flecha--despues" type="button" aria-label="Foto siguiente">›</button>
+  </dialog>
+
   <footer class="pie">
     <div class="contenedor pie__interior">
       <p class="pie__linea">&copy; <span id="anio"></span> DeMaria Consultorios · Cordón, Montevideo · Las características y precios pueden variar.</p>
@@ -182,6 +199,7 @@
 
   <script src="js/config.js"></script>
   <script src="js/main.js"></script>
+  <script src="js/galeria.js"></script>
   <script src="js/selector.js"></script>
 </body>
 </html>
