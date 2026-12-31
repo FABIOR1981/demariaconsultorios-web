@@ -766,3 +766,4 @@ h3 { font-size: 1.2rem; }
   .encabezado__reservar { padding-inline: 0.8rem; margin-right: 0.2rem; }
 }
 @media (max-width: 345px) { .marca { font-size: 0.85rem; } }
+.condicion { margin: 0; text-align: center; color: var(--texto-suave); }
