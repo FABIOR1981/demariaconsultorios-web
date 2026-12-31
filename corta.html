@@ -22,6 +22,7 @@
         <a href="#espacios">Espacios</a>
         <a href="#precios">Precios</a>
         <a href="#horarios">Horarios</a>
+        <a href="#" class="js-preguntas">Preguntas</a>
         <a href="#ubicacion">Ubicación</a>
         <a href="#" class="js-agenda">Agenda</a>
         <a href="#contacto" class="boton boton--primario boton--compacto js-whatsapp">Reservar</a>
@@ -126,6 +127,7 @@
           <p>Cuponeras, talleres y reuniones (hasta <span data-config="tallerMaximo">10</span> personas) a consultar.</p>
           <p>Cancelás o cambiás sin costo avisando con <span data-config="cancelacionHoras">24</span> hs de anticipación.</p>
           <p>Si querés, coordinamos los turnos de tus pacientes.</p>
+          <a href="#" class="js-preguntas">¿Dudas? Preguntas frecuentes</a>
         </div>
       </div>
     </section>
@@ -190,6 +192,39 @@
     <button class="fotos__flecha fotos__flecha--despues" type="button" aria-label="Foto siguiente">›</button>
   </dialog>
 
+  <dialog class="preguntas" aria-labelledby="preguntas-titulo">
+    <header>
+      <h2 id="preguntas-titulo">Preguntas frecuentes</h2>
+      <button class="preguntas__cerrar" type="button" aria-label="Cerrar">✕</button>
+    </header>
+        <div class="faq">
+          <details class="faq__item">
+            <summary>¿Qué incluye el precio por hora?<span class="faq__icono" aria-hidden="true"></span></summary>
+            <p>El consultorio equipado con aire acondicionado y WiFi, la sala de espera, la recepción y la cobertura SUAT.</p>
+          </details>
+          <details class="faq__item">
+            <summary>¿Puedo cancelar o cambiar mi horario?<span class="faq__icono" aria-hidden="true"></span></summary>
+            <p>Sí. Cancelar y cambiar el horario es sin costo si avisás con 24 hs de anticipación.</p>
+          </details>
+          <details class="faq__item">
+            <summary>¿Para qué profesiones sirven los consultorios?<span class="faq__icono" aria-hidden="true"></span></summary>
+            <p>Para abogados, escribanos, psicólogos, médicos, fisioterapeutas, masajistas, reiki y otras terapias alternativas.</p>
+          </details>
+          <details class="faq__item">
+            <summary>¿Puedo usar un consultorio para talleres o reuniones?<span class="faq__icono" aria-hidden="true"></span></summary>
+            <p>Sí, uno de los consultorios admite hasta <span data-config="tallerMaximo">10</span> personas. El costo se consulta según la actividad.</p>
+          </details>
+          <details class="faq__item">
+            <summary>¿Coordinan los turnos de mis pacientes?<span class="faq__icono" aria-hidden="true"></span></summary>
+            <p>Sí, si querés coordinamos sus turnos. Consultanos los detalles.</p>
+          </details>
+          <details class="faq__item">
+            <summary>¿Cómo reservo?<span class="faq__icono" aria-hidden="true"></span></summary>
+            <p>Escribinos por WhatsApp. Si alquilás seguido, te damos un usuario para reservar vos en la agenda online.</p>
+          </details>
+        </div>
+  </dialog>
+
   <footer class="pie">
     <div class="contenedor pie__interior">
       <p class="pie__linea">&copy; <span id="anio"></span> DeMaria Consultorios · Cordón, Montevideo · Las características y precios pueden variar.</p>
@@ -200,6 +235,7 @@
   <script src="js/config.js"></script>
   <script src="js/main.js"></script>
   <script src="js/galeria.js"></script>
+  <script src="js/preguntas.js"></script>
   <script src="js/selector.js"></script>
 </body>
 </html>

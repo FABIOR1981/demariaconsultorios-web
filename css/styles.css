@@ -802,3 +802,12 @@ body:has(.fotos[open]) { overflow: hidden; }
 .fotos__flecha { top: 50%; transform: translateY(-50%); }
 .fotos__flecha--antes { left: 8px; }
 .fotos__flecha--despues { right: 8px; }
+
+/* ---------- VENTANA DE PREGUNTAS ---------- */
+.preguntas { width: min(640px, 94%); max-height: 85dvh; padding: 1.2rem; border: 0; border-radius: var(--radio); background: #fff; color: var(--texto); overscroll-behavior: contain; }
+.preguntas::backdrop { background: rgba(11, 28, 32, 0.45); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); }
+body:has(.preguntas[open]) { overflow: hidden; }
+.preguntas header { display: flex; justify-content: space-between; align-items: center; gap: 1rem; margin-bottom: 1rem; }
+.preguntas h2 { margin: 0; font-size: 1.4rem; }
+.preguntas__cerrar { flex: none; width: 44px; height: 44px; border: 0; border-radius: 50%; background: var(--niebla); color: var(--petroleo); font-size: 1.2rem; cursor: pointer; }
+.preguntas .faq__item { border: 1px solid rgba(15, 61, 70, 0.15); border-radius: var(--radio-chico); flex: none; }
