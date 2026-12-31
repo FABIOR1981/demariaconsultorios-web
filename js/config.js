@@ -42,7 +42,7 @@ const CONFIG = {
 
   // ----- Horarios -----
   horarios: [
-    { dias: "Lunes a viernes", horas: "8:00 a 21:00" },
+    { dias: "Lunes a viernes", horas: "8:00 a 22:00" },
     { dias: "Sábados", horas: "8:00 a 16:00" },
     { dias: "Domingos", horas: "Cerrado" },
   ],
