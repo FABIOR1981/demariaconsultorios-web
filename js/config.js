@@ -14,8 +14,10 @@ const CONFIG = {
   // Número de WhatsApp en formato internacional, sin "+" ni espacios.
   // Ejemplo: "59899123456"
   whatsapp: "59891001334",
-  // Mensaje que se precarga cuando alguien toca un botón de reserva.
+  // Mensajes precargados según el botón que se toca.
   mensajeWhatsapp: "Hola, quisiera consultar disponibilidad para reservar un consultorio en DeMaria Consultorios.",
+  mensajeUsuario: "Hola, alquilo seguido (o pienso hacerlo) y quisiera un usuario para agendarme en DeMaria Consultorios.",
+  mensajeConsulta: "Hola, quisiera hacer una consulta sobre los consultorios de DeMaria.",
 
   // ----- Agenda -----
   // Al pasar a un dominio propio, cambiar solo esta línea.

@@ -30,9 +30,9 @@ document.addEventListener("DOMContentLoaded", () => {
     enlace.href = CONFIG.agendaUrl;
   });
 
-  // Todos los botones de reserva llevan a WhatsApp con el mensaje de config.js
-  const mensaje = encodeURIComponent(CONFIG.mensajeWhatsapp);
+  // data-mensaje elige un texto de config.js; sin él, el de reserva
   document.querySelectorAll(".js-whatsapp").forEach((enlace) => {
+    const mensaje = encodeURIComponent(CONFIG[enlace.dataset.mensaje ?? "mensajeWhatsapp"]);
     enlace.href = `https://wa.me/${CONFIG.whatsapp}?text=${mensaje}`;
     enlace.target = "_blank";
     enlace.rel = "noopener";
