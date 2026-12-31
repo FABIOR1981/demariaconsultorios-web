@@ -767,3 +767,22 @@ h3 { font-size: 1.2rem; }
 }
 @media (max-width: 345px) { .marca { font-size: 0.85rem; } }
 .condicion { margin: 0; text-align: center; color: var(--texto-suave); }
+
+/* ---------- VERSIÓN CORTA ---------- */
+.corta .seccion { padding: 2.5rem 0; }
+.corta .seccion__encabezado { margin-bottom: 1.5rem; }
+.resumen { max-width: 640px; margin: 0 auto; align-items: center; text-align: center; }
+.resumen p { margin-bottom: 0.4rem; }
+@media (max-width: 720px) {
+  .corta .inicio { padding: 1.5rem 0 0; }
+  .corta .inicio__visual { display: none; }
+  .corta .espacios__grilla { grid-template-columns: 1fr 1fr; gap: 0.7rem; }
+  .corta .tarjeta img { height: 110px; }
+  .corta .tarjeta__cuerpo { padding: 0.8rem; }
+  .corta .tarjeta__cuerpo h3 { font-size: 1rem; }
+  .corta .tarjeta__cuerpo p { font-size: 0.85rem; line-height: 1.4; margin: 0; }
+  .corta .pasos { gap: 0.6rem; }
+  .corta .pasos li { padding: 0.9rem 1.1rem; }
+  .corta .pasos li::before { float: left; margin-right: 0.8rem; line-height: 1.2; }
+  .corta .pasos li > * { overflow: hidden; }
+}
