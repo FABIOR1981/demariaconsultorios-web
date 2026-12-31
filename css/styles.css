@@ -753,3 +753,16 @@ h3 { font-size: 1.2rem; }
 .pasos p { margin: 0; color: var(--texto-suave); }
 .pasos__acciones { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.9rem; margin-top: 2rem; }
 @media (max-width: 720px) { .pasos { grid-template-columns: 1fr; } }
+
+/* En el celular el menú está plegado: Reservar queda a la vista en el encabezado */
+.encabezado__reservar { display: none; }
+@media (max-width: 720px) {
+  .encabezado__reservar { display: inline-flex; margin-left: auto; margin-right: 0.5rem; }
+  .menu .boton { display: none; }
+}
+@media (max-width: 420px) {
+  .encabezado__interior { padding-inline: 0.8rem; }
+  .marca { font-size: 1rem; }
+  .encabezado__reservar { padding-inline: 0.8rem; margin-right: 0.2rem; }
+}
+@media (max-width: 345px) { .marca { font-size: 0.85rem; } }
